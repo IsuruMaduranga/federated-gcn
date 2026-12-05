@@ -1,5 +1,14 @@
 # Federated Learning framework for Graph Neural Networks
 
+## Thesis and papers
+
+This framework is part of our undergraduate thesis at the Department of Computer Science and Engineering, University of Moratuwa: *Privacy-Preserving Machine Learning on Distributed Graphs* (2021), by Damitha Senevirathne, Isuru Wijesiri and Suchitha Dehigaspitiya, supervised by Dr Miyuru Dayarathna and Prof. Sanath Jayasena. Read the [thesis (PDF)](thesis/privacy-preserving-ml-on-distributed-graphs.pdf).
+
+The work led to two papers. Parts of the thesis reuse material from the first of them (© 2020 IEEE).
+
+* *Memory-Efficient Graph Convolutional Network-Based Distributed Link Prediction*, [IEEE International Conference on Big Data 2020](https://ieeexplore.ieee.org/document/9377874).
+* *High Accuracy Link Prediction in a Collaborative Multi-Organization Graph Learning System*, accepted at the Federated HPC Workshop at HiPC 2026.
+
 ## Introduction
 This small framework can be used to scale up and train any Tensorflow or Pytrorch based graph neural network in federated manner on partitioned graphs or distributed graphs. Some graphs are too large and consumes huge amount of time if we train a neural network on it. In this case distributed learning is a potential approach but in some cases (Ex;- distributed graphs located on different datacenters) federated learning can be better becase it minimizes the communication overhead and speed up the training.
 
